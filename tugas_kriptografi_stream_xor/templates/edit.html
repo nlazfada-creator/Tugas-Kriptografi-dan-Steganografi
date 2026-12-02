@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit Catatan</title>
+<style>body{font-family:Arial,sans-serif;max-width:700px;margin:35px auto;padding:0 16px}
+input,textarea{width:100%;padding:9px;margin:6px 0 14px;box-sizing:border-box}
+button,a{padding:8px 12px;background:#2457a7;color:white;border:0;text-decoration:none;border-radius:4px}</style>
+</head>
+<body>
+<h1>Edit catatan #{{ row.id }}</h1>
+<form method="post">
+  <label>Nama</label><input name="nama" maxlength="100" value="{{ row.nama }}" required>
+  <label>Isi catatan</label><textarea name="isi" rows="5" required>{{ row.isi }}</textarea>
+  <button type="submit">Simpan perubahan</button>
+  <a href="{{ url_for('index') }}">Batal</a>
+</form>
+</body></html>
